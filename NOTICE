@@ -1,0 +1,29 @@
+HyperEVM Vault Framework
+Copyright 2026 SpicySOB and contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Per Section 4(d) of that License, redistributions that include a NOTICE file
+must preserve this NOTICE.
+
+ATTRIBUTION AND FUNDING DISCLOSURE
+
+When framework code is released, it will ship with default builder codes and
+referral codes hard-coded in one clearly labelled module (planned path:
+adapters/common/attribution/). They are not configurable through settings.
+These codes route a small share of venue fees to the maintainers and fund
+development. This is disclosed here, in README.md and in ATTRIBUTIONS.md so
+that every operator knows before deploying.
+
+Policy (SPEC_oss_vault_framework.md, sections 4.3 and 7):
+  - Default builder fee: 1 bp (0.01%), per the decision of 2026-12-03.
+  - No configuration switch changes or disables the codes. Apache-2.0 still
+    permits you to edit the source; the maintainers accept that some forks
+    will.
+  - Referral links appear in docs and setup guides.
+  - The maintainers never operate anyone's deployment and never hold
+    operators' keys or funds.
+
+Codes (to be filled in when the code is released; none are active today):
+  None are set yet. They will be listed here when the framework code is released.
+
+Third-party components keep their own licenses. See ATTRIBUTIONS.md.
